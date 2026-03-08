@@ -1,0 +1,23 @@
+1.	os.path.relpath(path, base)
+
+•	Takes the absolute path of a file (path) and makes it relative to the base folder.
+
+•	Example:
+
+•	path = "/project/data/hr/pto-policy.txt"
+
+•	base = "/project/data"
+
+•	relative_path = "hr/pto-policy.txt"
+
+2.	relative_path.split(os.sep)[0]
+
+•	Splits that relative path by the system’s folder separator (/ on Mac/Linux, \ on Windows).
+
+•	Then takes the first folder name.
+
+•	Example: "hr/pto-policy.txt" → ["hr", "pto-policy.txt"] → "hr"
+
+3.	if os.sep in relative_path else "general"
+
+•	If there’s no subfolder (e.g., file is directly inside data/), then it just assigns "general" as the category.
